@@ -51,6 +51,9 @@ export default async function handler(
     case "PlSd":
       spreadsheetId = "1g6DZU2jC2aYLVYS9TseV24nVTQtXz7IbF3YbQ5TaBeQ"
       break
+    case "PlKa":
+      spreadsheetId = "18ot6JIlA-untgH8Lty7kNrI2IbAHCzRkAa6TCYZJ7lc"
+      break
     default:
       spreadsheetId = ""
   }
