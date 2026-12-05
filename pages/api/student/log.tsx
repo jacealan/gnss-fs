@@ -34,7 +34,7 @@ export default async function handler(
       spreadsheetId = "1nJ4r9jvmXm7112kyaEiwl-A-ANfHHnVTV6kAhAX8lOk"
       break
     case "PlSj":
-      spreadsheetId = "1V7R78rk1cS4nAnaFXNbr8sn1PR-TrTJELh4_wwPlEhc"
+      spreadsheetId = "1geXdHxZS58aeKiZGO3lN00VNEWVcQf9siBj7SvqnWPE"
       break
     case "PlSc":
       spreadsheetId = "11pWutAZn0gSkyCPKJHXvTHa08xxtmalyN3VOqx15gU8"
