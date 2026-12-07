@@ -13,7 +13,7 @@ const spanStyle = {
 const slideLists = [
   { imageNum: 2, link: "https://blog.naver.com/gnsc2505/224488196639" },
   { imageNum: 0, link: "https://blog.naver.com/gnpolya_ka" },
-  { imageNum: 1, link: "https://blog.naver.com/gnss0508" },
+  // { imageNum: 1, link: "https://blog.naver.com/gnss0508" },
   // { imageNum: 3, link: "https://blog.naver.com/gnsc2505" },
   { imageNum: 4, link: "https://blog.naver.com/gnpolya23/224361834779" },
   // { imageNum: 0, link: "https://blog.naver.com/gnsc2505/224310012716" },
